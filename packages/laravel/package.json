@@ -1,0 +1,27 @@
+{
+  "name": "@fyraui/laravel",
+  "version": "1.0.0",
+  "description": "Laravel Blade components for FyraUI",
+  "files": [
+    "dist/**/*",
+    "resources/**/*",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "tailwindcss --input ./src/input.css --output ./dist/fyraui.css --minify",
+    "build:js": "rollup -c",
+    "dev": "tailwindcss --input ./src/input.css --output ./dist/fyraui.css --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@fyraui/core": "^1.0.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "rollup": "^4.0.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "fyraui",
+  "version": "1.0.0",
+  "description": "Multi-framework component library with Tailwind CSS",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspaces run dev --parallel",
+    "build": "yarn workspaces run build",
+    "build:core": "yarn workspace @fyraui/core build",
+    "build:react": "yarn workspace @fyraui/react build",
+    "build:vue": "yarn workspace @fyraui/vue build",
+    "build:svelte": "yarn workspace @fyraui/svelte build",
+    "build:next": "yarn workspace @fyraui/next build",
+    "build:laravel": "yarn workspace @fyraui/laravel build",
+    "test": "yarn workspaces run test",
+    "test:core": "yarn workspace @fyraui/core test",
+    "test:react": "yarn workspace @fyraui/react test",
+    "test:vue": "yarn workspace @fyraui/vue test",
+    "test:svelte": "yarn workspace @fyraui/svelte test",
+    "test:next": "yarn workspace @fyraui/next test",
+    "lint": "yarn workspaces run lint",
+    "clean": "yarn workspaces run clean",
+    "storybook": "yarn workspace storybook dev"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "prettier": "^3.0.0",
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "yarn@4.0.0"
+}
